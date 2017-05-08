@@ -16,3 +16,10 @@ Run conda update --all
 Run conda install mingw libpython
 Install the latest version of Theano, pip install git+git://github.com/Theano/Theano.git
 Run pip install git+git://github.com/fchollet/keras.git
+
+
+
+
+h = hist(x)
+h$density = h$counts/sum(h$counts)*100
+plot(h,freq=FALSE)
